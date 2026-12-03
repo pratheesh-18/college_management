@@ -34,6 +34,8 @@ PostgreSQL database connections are configured using environment variables in `s
 
 ## 🚀 Quick Start & Building
 
+> 💡 **New to this project?** Follow our step-by-step **[Beginner's Guide](BEGINNER_GUIDE.md)** for a complete walkthrough!
+
 ### 1. Clean & Build Package
 Navigate to the `backend/` directory and execute:
 ```bash
