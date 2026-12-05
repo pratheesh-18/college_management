@@ -9,8 +9,7 @@
 **/*.rar
 
 # Maven Wrapper & Cache
-.mvn/
-!.mvn/wrapper/maven-wrapper.jar
+!**/.mvn/wrapper/maven-wrapper.jar
 *.log
 
 # Node.js & Frontend dependencies
